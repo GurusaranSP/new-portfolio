@@ -218,7 +218,7 @@ export const profile = {
         ],
         metric: { value: 60, suffix: '%', label: 'faster processing' },
         tags: ['Python', 'PyPDF2', 'pyttsx3', 'Threading'],
-        githubUrl: 'TODO_PDF_READER_GITHUB_URL',
+        githubUrl: 'https://github.com/GurusaranSP/Pdf-Reader-Audiobook',
       },
       {
         id: 'desktop-browser',
@@ -233,7 +233,7 @@ export const profile = {
         ],
         metric: { value: 50, suffix: '%', label: 'faster rendering' },
         tags: ['Python', 'PyQt5', 'QtWebEngine'],
-        githubUrl: 'TODO_WEB_BROWSER_GITHUB_URL',
+        githubUrl: 'https://github.com/GurusaranSP/Web-Browser',
       },
       {
         id: 'eduhax-python',
@@ -248,7 +248,7 @@ export const profile = {
         ],
         metric: null,
         tags: ['Python', 'Tkinter', 'Turtle'],
-        githubUrl: 'TODO_EDUHAX_PROJECTS_GITHUB_URL',
+        githubUrl: 'https://github.com/GurusaranSP/Eduhax_Projects',
       },
       {
         id: 'pharmacy-lakehouse-card',
