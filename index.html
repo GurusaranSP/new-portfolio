@@ -1,102 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QuanticaOS - Portfolio Operating System</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-</head>
-<body>
-    <!-- Boot Loader -->
-    <div id="bootLoader" class="boot-loader">
-        <div class="boot-content">
-            <div class="logo">
-                <span class="logo-text">QuanticaOS</span>
-                <span class="version">v2.0.1</span>
-            </div>
-            <div class="boot-progress">
-                <div class="progress-bar">
-                    <div class="progress-fill"></div>
-                </div>
-                <div class="boot-text">Booting QuanticaOS v2.1.0...</div>
-            </div>
-            <div class="boot-logs">
-                <div class="log-line">Loading neural networks... <span class="status-ok">[OK]</span></div>
-                <div class="log-line">Initializing kernel...... <span class="status-ok">[OK]</span></div>
-                <div class="log-line">Starting network services... <span class="status-ok">[OK]</span></div>
-                <div class="log-line">Loading system modules... <span class="status-ok">[OK]</span></div>
-                <div class="log-line">Connecting to portfolio database... <span class="status-ok">[OK]</span></div>
-                <div class="log-line">System ready. Welcome to QuanticaOS!</div>
-            </div>
-        </div>
-    </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guru Saran Satsangi Peddinti — Data Science &amp; ML Portfolio</title>
+    <meta
+      name="description"
+      content="Data Science student at IIT Madras with a strong foundation in Python, SQL, statistics, and machine learning. Skilled in designing and implementing end-to-end data analytics workflows encompassing data ingestion, transformation, visualization, and predictive modeling. Proficient in leveraging big data and MLOps tools such as Apache Spark, Databricks, Delta Lake, and MLflow to build scalable and efficient data solutions."
+    />
 
-    <!-- Desktop Environment -->
-    <div id="desktop" class="desktop">
-        <!-- Desktop Background -->
-        <div class="desktop-bg"></div>
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="TODO_PORTFOLIO_URL" />
+    <meta property="og:title" content="Guru Saran Satsangi Peddinti — Data Science &amp; ML Portfolio" />
+    <meta
+      property="og:description"
+      content="Data Science student at IIT Madras building end-to-end data pipelines and machine learning workflows with Python, Apache Spark, Databricks, Delta Lake, and MLflow."
+    />
+    <!-- TODO: Add public/og-image.png (1200x630) before deploying -->
+    <meta property="og:image" content="/og-image.png" />
 
-        <!-- Desktop Icons -->
-        <div class="desktop-icons">
-            <div class="desktop-icon" data-app="about">
-                <i class="fas fa-user-circle"></i>
-                <span>About Me</span>
-            </div>
-            <div class="desktop-icon" data-app="projects">
-                <i class="fas fa-code-branch"></i>
-                <span>Projects</span>
-            </div>
-            <div class="desktop-icon" data-app="skills">
-                <i class="fas fa-brain"></i>
-                <span>Skills</span>
-            </div>
-            <div class="desktop-icon" data-app="education">
-                <i class="fas fa-graduation-cap"></i>
-                <span>Education</span>
-            </div>
-            <div class="desktop-icon" data-app="certifications">
-                <i class="fas fa-certificate"></i>
-                <span>Certifications</span>
-            </div>
-            <div class="desktop-icon" data-app="contact">
-                <i class="fas fa-envelope"></i>
-                <span>Contact</span>
-            </div>
-            <div class="desktop-icon" data-app="terminal">
-                <i class="fas fa-terminal"></i>
-                <span>Terminal</span>
-            </div>
-        </div>
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Guru Saran Satsangi Peddinti — Data Science &amp; ML Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Data Science student at IIT Madras building end-to-end data pipelines and machine learning workflows."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
 
-        <!-- Windows Container -->
-        <div id="windowsContainer" class="windows-container"></div>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-        <!-- Taskbar -->
-        <div class="taskbar">
-            <div class="taskbar-left">
-                <div class="start-button">
-                    <i class="fas fa-th"></i>
-                    <span>QuanticaOS</span>
-                </div>
-                <div class="taskbar-apps" id="taskbarApps"></div>
-            </div>
-            <div class="taskbar-right">
-                <div class="system-tray">
-                    <div class="tray-item" id="currentTime"></div>
-                    <div class="tray-item">
-                        <i class="fas fa-wifi"></i>
-                    </div>
-                    <div class="tray-item">
-                        <i class="fas fa-battery-three-quarters"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
 
-    <script src="script.js"></script>
-</body>
+    <!-- Prevent theme flash on first paint -->
+    <script>
+      (function () {
+        var theme = 'dark';
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light' || saved === 'dark') {
+            theme = saved;
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+            theme = 'light';
+          }
+        } catch (e) {
+          if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+            theme = 'light';
+          }
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Guru Saran Satsangi Peddinti",
+        "jobTitle": "Data Science Student & ML Practitioner",
+        "url": "TODO_PORTFOLIO_URL",
+        "email": "mailto:saransatsangiguru@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Vizianagaram",
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Indian Institute of Technology Madras"
+        },
+        "sameAs": [
+          "TODO_GITHUB_URL",
+          "TODO_LINKEDIN_URL"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
