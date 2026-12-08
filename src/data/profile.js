@@ -15,8 +15,8 @@ export const profile = {
     fullLocation: 'Jami, Vizianagaram, Andhra Pradesh',
     resumeUrl: '/guru-saran.pdf',
     portfolioUrl: 'TODO_PORTFOLIO_URL',
-    githubUrl: 'TODO_GITHUB_URL',
-    linkedinUrl: 'TODO_LINKEDIN_URL',
+    githubUrl: 'https://github.com/GurusaranSP',
+    linkedinUrl: 'https://www.linkedin.com/in/gurusaransp?utm_source=share_via&utm_content=profile&utm_medium=member_android',
   },
 
   nav: [
@@ -83,7 +83,7 @@ export const profile = {
     subtitle: 'Featured end-to-end Lakehouse architecture built on Spark and Delta Lake.',
     period: 'Dec 2025 – Jan 2026',
     tensorShape: '[1,000,000 × 12]',
-    githubUrl: 'TODO_PHARMACY_GITHUB_URL',
+    githubUrl: 'https://github.com/GurusaranSP/pharmacy-analytics-lakehouse',
     stages: [
       {
         id: 'source',
