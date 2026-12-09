@@ -40,6 +40,9 @@ Before deploying, update the marked placeholders:
 
 ## Deployment
 
+### Netlify
+The repository's `netlify.toml` runs `npm run build` and publishes Vite's `dist` directory. These settings override conflicting build settings in the Netlify UI.
+
 ### Vercel
 1. Push the repository to GitHub.
 2. Import the project in [Vercel](https://vercel.com/).
